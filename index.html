@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ResQuake — Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --ink: #2c353f;
+      --muted: #5a6675;
+      --border: #e2e8f0;
+      --accent: #cfe5fa;
+      --rose: #f4e3e3;
+      --mint: #ddebe3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.65rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 14px;
+    }
+    section.notice {
+      background: var(--rose);
+      border-color: #e8caca;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+    }
+    p, li {
+      margin: 0 0 8px;
+      font-size: 0.96rem;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>ResQuake Gizlilik Politikası</h1>
+      <p class="meta">Son güncelleme: 2026 • Uygulama: ResQuake (Android &amp; iOS)</p>
+    </header>
+
+    <section class="notice">
+      <h2>Önemli Yasal Uyarı (Resmi Kurum Bağlantısı Yoktur)</h2>
+      <p>
+        <strong>ResQuake</strong> bağımsız bir afet hazırlık ve bilgilendirme uygulamasıdır. AFAD, Boğaziçi Üniversitesi Kandilli Rasathanesi (KOERI) veya herhangi bir devlet kurumuyla resmi bağlantısı yoktur.
+      </p>
+      <p>
+        Uygulamadaki deprem kayıtları, toplanma alanı önerileri ve ilk yardım rehberi yalnızca genel bilgilendirme amaçlıdır; <strong>resmi erken uyarı sistemi, profesyonel tıbbi müdahale veya 112 Acil Çağrı Merkezi yerine geçmez</strong>.
+      </p>
+    </section>
+
+    <section>
+      <h2>1. Toplanan ve Saklanan Veriler</h2>
+      <p>
+        ResQuake kullanıcı hesabı gerektirmez ve kişisel verilerinizi kendi sunucularında toplamaz, saklamaz veya üçüncü taraflara satmaz.
+      </p>
+      <ul>
+        <li><strong>Cihaz İçi Veriler:</strong> Acil irtibat numaraları, Tıbbi Kimlik bilgileri (kan grubu, alerji, kronik rahatsızlık vb.), Deprem Çantası listesi ve kaydettiğiniz toplanma alanları yalnızca kendi cihazınızın yerel depolama alanında (AsyncStorage) tutulur. Uygulamayı sildiğinizde bu veriler cihazınızdan kalıcı olarak silinir.</li>
+        <li><strong>Reklam ve Takip:</strong> Uygulama reklam ağı, kullanıcı profilleme veya üçüncü taraf izleme SDK'sı içermez.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Uygulama İzinleri ve Kullanım Amaçları</h2>
+      <ul>
+        <li><strong>Konum İzni (İsteğe Bağlı):</strong> Yalnızca haritada konumunuzu göstermek, depremlere olan mesafenizi hesaplamak, yakın toplanma alanlarını aramak ve sizin onayınızla acil kişilerinize konumlu SMS taslağı oluşturmak için anlık kullanılır. Konum geçmişiniz sunucuda tutulmaz.</li>
+        <li><strong>Kamera İzni (İsteğe Bağlı):</strong> Yalnızca Acil Durum Feneri özelliğinde cihaz flaşını (LED) açıp kapatmak için kullanılır. Fotoğraf veya video çekilmez, kaydedilmez.</li>
+        <li><strong>Ses ve Titreşim:</strong> Acil durum düdüğünün çalabilmesi için kullanılır.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Üçüncü Taraf Veri ve Harita Servisleri</h2>
+      <p>Uygulama yalnızca açık kaynaklı veya kamuya açık servislerden anlık veri çeker:</p>
+      <ul>
+        <li><strong>Deprem Verileri:</strong> AFAD Deprem Dairesi ve Kandilli Rasathanesi (KOERI) kamuya açık veri akışları.</li>
+        <li><strong>Harita, Adres ve Yaya Rotası:</strong> OpenStreetMap, Overpass API, Photon/Nominatim ve OSRM. (Adres aradığınızda veya yakındaki parkları sorguladığınızda yalnızca ilgili koordinat/arama metni bu servislere iletilir.)</li>
+        <li><strong>Dış Bağlantılar:</strong> Resmi toplanma alanı sorgulama bağlantısı kullanıcıyı e-Devlet Kapısı'na (turkiye.gov.tr) yönlendirir.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. İlk Yardım Rehberi Kaynakçası</h2>
+      <ul>
+        <li>AFAD — Afet Bilinci ve Deprem Rehberi (afad.gov.tr)</li>
+        <li>Türk Kızılay — Temel İlk Yardım El Kitabı (kizilay.org.tr)</li>
+        <li>T.C. Sağlık Bakanlığı — Temel İlk Yardım Uygulamaları Kılavuzu (saglik.gov.tr)</li>
+        <li>IFRC &amp; ERC — Uluslararası Temel İlk Yardım Kılavuzları</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Çocukların Gizliliği ve İletişim</h2>
+      <p>
+        ResQuake herhangi bir kişisel veri toplamadığı için 13 yaş altı kullanıcılara ait veri de sunucularda işlenmez.
+      </p>
+      <p>
+        Gizlilik politikası veya uygulama hakkında sorularınız için iletişim sayfası üzerinden ulaşabilirsiniz:
+        <a href="https://github.com/emely022/resquake-privacy">github.com/emely022/resquake-privacy</a>
+      </p>
+    </section>
+
+    <footer>
+      ResQuake • Bağımsız Deprem ve Afet Hazırlık Uygulaması
+    </footer>
+  </main>
+</body>
+</html>
